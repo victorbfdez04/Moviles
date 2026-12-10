@@ -15,7 +15,7 @@ jobs:
           SUPABASE_KEY: "sb_publishable_xs30zDbEog7MREjUh_COxg_ek1Me535"
         run: |
           response=$(curl -s -o response.json -w "%{http_code}" \
-          "${SUPABASE_URL}/rest/v1/tarea?select=id_tarea&limit=1" \
+          "${SUPABASE_URL}/rest/v1/Tarea?select=id_tarea&limit=1" \
           -H "apikey: ${SUPABASE_KEY}" \
           -H "Authorization: Bearer ${SUPABASE_KEY}")
           
